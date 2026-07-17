@@ -1,4 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
+// Tailwind safelist (keep classes generated for dynamic color tokens):
+// bg-brand-purple bg-brand-orange bg-brand-pink bg-brand-green bg-brand-yellow
+// text-brand-purple text-brand-orange text-brand-pink text-brand-green text-brand-yellow
+// bg-brand-purple/10 bg-brand-orange/10 bg-brand-pink/10 bg-brand-green/10
+// bg-brand-purple/15 bg-brand-orange/15 bg-brand-pink/15 bg-brand-green/15
 import logo from "@/assets/eduplay-logo.png.asset.json";
 
 const DOWNLOAD_URL =

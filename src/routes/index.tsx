@@ -115,6 +115,14 @@ function Hero() {
               <GithubIcon className="h-5 w-5" />
               Xem trên GitHub
             </a>
+            <a
+              href={SOURCE_URL}
+              target="_blank" rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-6 py-3.5 font-semibold hover:bg-secondary transition"
+            >
+              <CodeIcon className="h-5 w-5" />
+              Xem mã nguồn
+            </a>
           </div>
           <p className="mt-4 text-xs text-muted-foreground">
             Miễn phí phi thương mại • Phiên bản mới nhất v1.0.0 RC2

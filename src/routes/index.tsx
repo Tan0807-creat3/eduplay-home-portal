@@ -477,7 +477,7 @@ function SystemReq() {
         <ReqCard title="Khuyến nghị" rows={rec} accent="brand-purple" featured />
       </div>
       <p className="mt-6 text-sm text-muted-foreground">
-        * Hiện phiên bản đang trong giai đoạn phát triển và chỉ hỗ trợ Windows.
+        * Phiên bản v1.0.0 đã chính thức phát hành, hiện hỗ trợ Windows.
       </p>
     </section>
   );

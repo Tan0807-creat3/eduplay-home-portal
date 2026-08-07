@@ -345,7 +345,7 @@ function ExportModes() {
 
 function PlayModes() {
   return (
-    <section className="relative py-24 bg-gradient-to-b from-transparent via-brand-orange/5 to-transparent">
+    <section id="modes" className="relative py-24 bg-gradient-to-b from-transparent via-brand-orange/5 to-transparent">
       <div className="mx-auto max-w-7xl px-6">
         <SectionHead eyebrow="Chế độ xuất bản" title={<>Chọn chế độ <span className="text-gradient-brand">phù hợp mục đích</span></>} sub="Cùng một bộ câu hỏi, nhưng trải nghiệm khác nhau cho giảng dạy và luyện tập." />
         <div className="mt-14 grid md:grid-cols-2 gap-6">

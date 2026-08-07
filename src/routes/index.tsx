@@ -124,9 +124,9 @@ function Hero() {
               Xem mã nguồn
             </a>
           </div>
-          <p className="mt-4 text-xs text-muted-foreground">
-            Miễn phí phi thương mại • Phiên bản mới nhất v1.0.0 RC2
-          </p>
+            <p className="mt-4 text-xs text-muted-foreground">
+              Miễn phí phi thương mại • Phiên bản mới nhất v1.0.0
+            </p>
         </div>
 
         <div className="relative">

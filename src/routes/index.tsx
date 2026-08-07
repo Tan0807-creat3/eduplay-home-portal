@@ -7,8 +7,9 @@ import { createFileRoute } from "@tanstack/react-router";
 import logo from "@/assets/eduplay-logo.png.asset.json";
 
 const DOWNLOAD_URL =
-  "https://github.com/Tan0807-creat3/EduPlay-Studio/releases/download/v1.0.0-rc2/EduPlay-Studio-v1.0.0-Setup.exe";
+  "https://github.com/Tan0807-creat3/EduPlay-Studio/releases/download/v1.0.0/EduPlay-Studio-v1.0.0-Setup.exe";
 const GITHUB_URL = "https://github.com/Tan0807-creat3/EduPlay-Studio/releases";
+const SOURCE_URL = "https://github.com/Tan0807-creat3/EduPlay-Studio/";
 
 export const Route = createFileRoute("/")({
   head: () => ({

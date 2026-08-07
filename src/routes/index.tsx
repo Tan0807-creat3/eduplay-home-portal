@@ -7,8 +7,9 @@ import { createFileRoute } from "@tanstack/react-router";
 import logo from "@/assets/eduplay-logo.png.asset.json";
 
 const DOWNLOAD_URL =
-  "https://github.com/Tan0807-creat3/EduPlay-Studio/releases/download/v1.0.0-rc2/EduPlay-Studio-v1.0.0-Setup.exe";
+  "https://github.com/Tan0807-creat3/EduPlay-Studio/releases/download/v1.0.0/EduPlay-Studio-v1.0.0-Setup.exe";
 const GITHUB_URL = "https://github.com/Tan0807-creat3/EduPlay-Studio/releases";
+const SOURCE_URL = "https://github.com/Tan0807-creat3/EduPlay-Studio/";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -86,7 +87,7 @@ function Hero() {
         <div>
           <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card/70 backdrop-blur px-3 py-1.5 text-xs font-medium text-muted-foreground">
             <span className="h-2 w-2 rounded-full bg-brand-green animate-pulse" />
-            Đang phát hành • v1.0.0 RC2
+            Đang phát hành • v1.0.0
           </div>
           <h1 className="mt-6 text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.02]">
             <span className="text-gradient-brand">Learn.</span><br />
@@ -114,10 +115,18 @@ function Hero() {
               <GithubIcon className="h-5 w-5" />
               Xem trên GitHub
             </a>
+            <a
+              href={SOURCE_URL}
+              target="_blank" rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-6 py-3.5 font-semibold hover:bg-secondary transition"
+            >
+              <CodeIcon className="h-5 w-5" />
+              Xem mã nguồn
+            </a>
           </div>
-          <p className="mt-4 text-xs text-muted-foreground">
-            Miễn phí phi thương mại • Phiên bản mới nhất v1.0.0 RC2
-          </p>
+            <p className="mt-4 text-xs text-muted-foreground">
+              Miễn phí phi thương mại • Phiên bản mới nhất v1.0.0
+            </p>
         </div>
 
         <div className="relative">
@@ -144,8 +153,8 @@ function Hero() {
                 <MockTile color="orange" label="PLAY" cta="Chơi ngay" icon="▶" />
               </div>
               <div className="mt-6 flex justify-between text-[10px] text-muted-foreground">
-                <span>v1.0.0 RC2</span>
-                <span>Build 2026.07</span>
+                <span>v1.0.0</span>
+                <span>Build 2026.08</span>
               </div>
             </div>
           </div>
@@ -468,7 +477,7 @@ function SystemReq() {
         <ReqCard title="Khuyến nghị" rows={rec} accent="brand-purple" featured />
       </div>
       <p className="mt-6 text-sm text-muted-foreground">
-        * Hiện phiên bản đang trong giai đoạn phát triển và chỉ hỗ trợ Windows.
+        * Phiên bản v1.0.0 đã chính thức phát hành, hiện hỗ trợ Windows.
       </p>
     </section>
   );
@@ -497,7 +506,7 @@ function DownloadCTA() {
         <div className="absolute inset-0 opacity-30 bg-[radial-gradient(circle_at_20%_20%,white,transparent_40%)]" />
         <div className="relative grid lg:grid-cols-2 gap-10 items-center">
           <div>
-            <div className="inline-flex rounded-full bg-white/20 backdrop-blur px-3 py-1 text-xs font-semibold uppercase tracking-wider">v1.0.0 RC2</div>
+            <div className="inline-flex rounded-full bg-white/20 backdrop-blur px-3 py-1 text-xs font-semibold uppercase tracking-wider">v1.0.0</div>
             <h2 className="mt-4 text-4xl sm:text-5xl font-bold leading-tight">
               Sẵn sàng biến bài giảng thành cuộc chơi?
             </h2>
@@ -512,6 +521,9 @@ function DownloadCTA() {
               <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3.5 font-semibold hover:bg-white/10 transition">
                 <GithubIcon className="h-5 w-5" /> Xem tất cả phiên bản
               </a>
+              <a href={SOURCE_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3.5 font-semibold hover:bg-white/10 transition">
+                <CodeIcon className="h-5 w-5" /> Xem mã nguồn
+              </a>
             </div>
           </div>
           <div className="relative hidden lg:block">
@@ -524,7 +536,7 @@ function DownloadCTA() {
                 </div>
               </div>
               <div className="mt-6 space-y-2 text-sm text-white/90">
-                <div className="flex justify-between"><span>Phiên bản</span><span className="font-semibold">v1.0.0 RC2</span></div>
+                <div className="flex justify-between"><span>Phiên bản</span><span className="font-semibold">v1.0.0</span></div>
                 <div className="flex justify-between"><span>Nền tảng</span><span className="font-semibold">Windows 10/11</span></div>
                 <div className="flex justify-between"><span>Giấy phép</span><span className="font-semibold">PolyForm NC 1.0</span></div>
               </div>
@@ -595,6 +607,13 @@ function GithubIcon({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" className={className}>
       <path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.3 0 0 1-.3 3.3 1.2 1-.3 2-.4 3-.4s2 .1 3 .4c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 3 .1 3.3.8.8 1.2 1.9 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/>
+    </svg>
+  );
+}
+function CodeIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="m8 18-6-6 6-6" /><path d="m16 6 6 6-6 6" />
     </svg>
   );
 }

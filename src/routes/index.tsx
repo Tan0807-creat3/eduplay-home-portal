@@ -506,7 +506,7 @@ function DownloadCTA() {
         <div className="absolute inset-0 opacity-30 bg-[radial-gradient(circle_at_20%_20%,white,transparent_40%)]" />
         <div className="relative grid lg:grid-cols-2 gap-10 items-center">
           <div>
-            <div className="inline-flex rounded-full bg-white/20 backdrop-blur px-3 py-1 text-xs font-semibold uppercase tracking-wider">v1.0.0 RC2</div>
+            <div className="inline-flex rounded-full bg-white/20 backdrop-blur px-3 py-1 text-xs font-semibold uppercase tracking-wider">v1.0.0</div>
             <h2 className="mt-4 text-4xl sm:text-5xl font-bold leading-tight">
               Sẵn sàng biến bài giảng thành cuộc chơi?
             </h2>

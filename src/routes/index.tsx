@@ -153,8 +153,8 @@ function Hero() {
                 <MockTile color="orange" label="PLAY" cta="Chơi ngay" icon="▶" />
               </div>
               <div className="mt-6 flex justify-between text-[10px] text-muted-foreground">
-                <span>v1.0.0 RC2</span>
-                <span>Build 2026.07</span>
+                <span>v1.0.0</span>
+                <span>Build 2026.08</span>
               </div>
             </div>
           </div>

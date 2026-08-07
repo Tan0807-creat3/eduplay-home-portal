@@ -533,7 +533,7 @@ function DownloadCTA() {
                 </div>
               </div>
               <div className="mt-6 space-y-2 text-sm text-white/90">
-                <div className="flex justify-between"><span>Phiên bản</span><span className="font-semibold">v1.0.0 RC2</span></div>
+                <div className="flex justify-between"><span>Phiên bản</span><span className="font-semibold">v1.0.0</span></div>
                 <div className="flex justify-between"><span>Nền tảng</span><span className="font-semibold">Windows 10/11</span></div>
                 <div className="flex justify-between"><span>Giấy phép</span><span className="font-semibold">PolyForm NC 1.0</span></div>
               </div>

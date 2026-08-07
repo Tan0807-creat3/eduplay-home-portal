@@ -336,8 +336,17 @@ function ExportModes() {
             gradient="from-brand-orange to-brand-yellow"
           />
         </div>
+      </div>
+    </section>
+  );
+}
 
-        <div className="mt-10 grid md:grid-cols-2 gap-6">
+function PlayModes() {
+  return (
+    <section className="relative py-24 bg-gradient-to-b from-transparent via-brand-orange/5 to-transparent">
+      <div className="mx-auto max-w-7xl px-6">
+        <SectionHead eyebrow="Chế độ xuất bản" title={<>Chọn chế độ <span className="text-gradient-brand">phù hợp mục đích</span></>} sub="Cùng một bộ câu hỏi, nhưng trải nghiệm khác nhau cho giảng dạy và luyện tập." />
+        <div className="mt-14 grid md:grid-cols-2 gap-6">
           <ModeCard
             title="Chế độ Giảng dạy"
             desc="Xuất như một trò chơi trong lớp — cho phép chọn sai nhiều lần, phù hợp hoạt động trên giáo án PPT."

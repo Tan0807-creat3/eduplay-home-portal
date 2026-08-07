@@ -42,6 +42,7 @@ function Home() {
       <GameTypes />
       <QuestionTypes />
       <ExportModes />
+      <PlayModes />
       <Edubot />
       <SystemReq />
       <DownloadCTA />
@@ -61,6 +62,7 @@ function Nav() {
         <nav className="hidden md:flex items-center gap-8 text-sm text-muted-foreground">
           <a href="#features" className="hover:text-foreground transition">Tính năng</a>
           <a href="#games" className="hover:text-foreground transition">Thể loại game</a>
+          <a href="#modes" className="hover:text-foreground transition">Chế độ</a>
           <a href="#edubot" className="hover:text-foreground transition">AI Edubot</a>
           <a href="#requirements" className="hover:text-foreground transition">Yêu cầu</a>
           <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="hover:text-foreground transition">GitHub</a>
@@ -336,8 +338,17 @@ function ExportModes() {
             gradient="from-brand-orange to-brand-yellow"
           />
         </div>
+      </div>
+    </section>
+  );
+}
 
-        <div className="mt-10 grid md:grid-cols-2 gap-6">
+function PlayModes() {
+  return (
+    <section id="modes" className="relative py-24 bg-gradient-to-b from-transparent via-brand-orange/5 to-transparent">
+      <div className="mx-auto max-w-7xl px-6">
+        <SectionHead eyebrow="Chế độ xuất bản" title={<>Chọn chế độ <span className="text-gradient-brand">phù hợp mục đích</span></>} sub="Cùng một bộ câu hỏi, nhưng trải nghiệm khác nhau cho giảng dạy và luyện tập." />
+        <div className="mt-14 grid md:grid-cols-2 gap-6">
           <ModeCard
             title="Chế độ Giảng dạy"
             desc="Xuất như một trò chơi trong lớp — cho phép chọn sai nhiều lần, phù hợp hoạt động trên giáo án PPT."

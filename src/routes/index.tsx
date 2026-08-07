@@ -42,6 +42,7 @@ function Home() {
       <GameTypes />
       <QuestionTypes />
       <ExportModes />
+      <PlayModes />
       <Edubot />
       <SystemReq />
       <DownloadCTA />

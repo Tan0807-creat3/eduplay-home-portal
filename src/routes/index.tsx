@@ -62,6 +62,7 @@ function Nav() {
         <nav className="hidden md:flex items-center gap-8 text-sm text-muted-foreground">
           <a href="#features" className="hover:text-foreground transition">Tính năng</a>
           <a href="#games" className="hover:text-foreground transition">Thể loại game</a>
+          <a href="#modes" className="hover:text-foreground transition">Chế độ</a>
           <a href="#edubot" className="hover:text-foreground transition">AI Edubot</a>
           <a href="#requirements" className="hover:text-foreground transition">Yêu cầu</a>
           <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="hover:text-foreground transition">GitHub</a>

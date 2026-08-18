@@ -9,6 +9,7 @@ import logo from "@/assets/eduplay-logo.png.asset.json";
 const DOWNLOAD_URL =
   "https://github.com/Tan0807-creat3/EduPlay-Studio/releases/download/v1.0.0/EduPlay-Studio-v1.0.0-Setup.exe";
 const GITHUB_URL = "https://github.com/Tan0807-creat3/EduPlay-Studio/";
+const WIKI_URL = "https://github.com/Tan0807-creat3/EduPlay-Studio/wiki";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -65,6 +66,7 @@ function Nav() {
           <a href="#edubot" className="hover:text-foreground transition">AI Edubot</a>
           <a href="#requirements" className="hover:text-foreground transition">Yêu cầu</a>
           <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="hover:text-foreground transition">GitHub</a>
+          <a href={WIKI_URL} target="_blank" rel="noreferrer" className="hover:text-foreground transition">Wiki</a>
         </nav>
         <a
           href={DOWNLOAD_URL}
@@ -107,14 +109,6 @@ function Hero() {
               <DownloadIcon className="h-5 w-5" />
               Tải EduPlay Studio
               <span className="text-xs opacity-80 font-normal border-l border-white/30 pl-3">Windows • 1GB+</span>
-            </a>
-            <a
-              href={GITHUB_URL}
-              target="_blank" rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-6 py-3.5 font-semibold hover:bg-secondary transition"
-            >
-              <GithubIcon className="h-5 w-5" />
-              Xem trên GitHub
             </a>
             <a
               href={GITHUB_URL}

@@ -504,6 +504,42 @@ function ReqCard({ title, rows, accent, featured }: { title: string; rows: strin
   );
 }
 
+function SecurityNote() {
+  return (
+    <section id="security-note" className="mx-auto max-w-7xl px-6 pb-12">
+      <div className="rounded-3xl border border-border/80 bg-card/80 backdrop-blur p-8 md:p-10 shadow-card-soft">
+        <div className="flex flex-col md:flex-row gap-6 md:items-start">
+          <div className="shrink-0 h-12 w-12 rounded-2xl bg-brand-yellow/15 text-brand-yellow grid place-items-center text-2xl">
+            🛡️
+          </div>
+          <div className="flex-1">
+            <h3 className="text-xl md:text-2xl font-bold">Tại sao Windows cảnh báo khi tải file?</h3>
+            <p className="mt-3 text-sm md:text-base text-muted-foreground leading-relaxed">
+              Khi bạn tải <code className="rounded bg-secondary px-1.5 py-0.5 text-xs font-semibold">EduPlay-Studio-v1.0.0-Setup.exe</code>,
+              trình duyệt hoặc Windows Defender / SmartScreen có thể hiển thị cảnh báo “không an toàn”.
+              Đây là cơ chế bảo vệ mặc định của Windows đối với các file installer chưa được ký số rộng rãi (code signing) hoặc chưa tích lũy đủ uy tín tải xuống.
+            </p>
+
+            <div className="mt-5 rounded-2xl border border-border bg-gradient-card p-5">
+              <div className="font-semibold text-sm">Cách bỏ qua cảnh báo SmartScreen</div>
+              <ol className="mt-3 space-y-2 text-sm text-muted-foreground list-decimal list-inside">
+                <li>Chạy file <b>EduPlay-Studio-v1.0.0-Setup.exe</b> sau khi tải xong.</li>
+                <li>Khi Windows SmartScreen hiện lên, chọn <b>More info</b> (Thêm thông tin).</li>
+                <li>Nhấn <b>Run anyway</b> (Chạy bằng mọi cách) để tiếp tục cài đặt.</li>
+              </ol>
+            </div>
+
+            <p className="mt-5 text-sm text-muted-foreground leading-relaxed">
+              File installer được đăng trực tiếp trên <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="text-brand-purple hover:underline">GitHub Releases</a> của EduPlay Studio.
+              Bạn có thể đối chiếu mã băm SHA-256 trên trang Release để đảm bảo file tải về là chính chủ.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function DownloadCTA() {
   return (
     <section className="mx-auto max-w-7xl px-6 pb-24">

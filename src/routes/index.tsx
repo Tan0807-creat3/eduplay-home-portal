@@ -525,9 +525,6 @@ function DownloadCTA() {
               <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3.5 font-semibold hover:bg-white/10 transition">
                 <GithubIcon className="h-5 w-5" /> Xem tất cả phiên bản
               </a>
-              <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3.5 font-semibold hover:bg-white/10 transition">
-                <GithubIcon className="h-5 w-5" /> Xem trên GitHub
-              </a>
             </div>
           </div>
           <div className="relative hidden lg:block">

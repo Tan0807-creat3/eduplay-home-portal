@@ -8,8 +8,7 @@ import logo from "@/assets/eduplay-logo.png.asset.json";
 
 const DOWNLOAD_URL =
   "https://github.com/Tan0807-creat3/EduPlay-Studio/releases/download/v1.0.0/EduPlay-Studio-v1.0.0-Setup.exe";
-const GITHUB_URL = "https://github.com/Tan0807-creat3/EduPlay-Studio/releases";
-const SOURCE_URL = "https://github.com/Tan0807-creat3/EduPlay-Studio/";
+const GITHUB_URL = "https://github.com/Tan0807-creat3/EduPlay-Studio/";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -118,12 +117,12 @@ function Hero() {
               Xem trên GitHub
             </a>
             <a
-              href={SOURCE_URL}
+              href={GITHUB_URL}
               target="_blank" rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-6 py-3.5 font-semibold hover:bg-secondary transition"
             >
-              <CodeIcon className="h-5 w-5" />
-              Xem mã nguồn
+              <GithubIcon className="h-5 w-5" />
+              Xem trên GitHub
             </a>
           </div>
             <p className="mt-4 text-xs text-muted-foreground">
@@ -532,8 +531,8 @@ function DownloadCTA() {
               <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3.5 font-semibold hover:bg-white/10 transition">
                 <GithubIcon className="h-5 w-5" /> Xem tất cả phiên bản
               </a>
-              <a href={SOURCE_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3.5 font-semibold hover:bg-white/10 transition">
-                <CodeIcon className="h-5 w-5" /> Xem mã nguồn
+              <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3.5 font-semibold hover:bg-white/10 transition">
+                <GithubIcon className="h-5 w-5" /> Xem trên GitHub
               </a>
             </div>
           </div>
@@ -582,9 +581,7 @@ function Footer() {
         <div>
           <div className="font-semibold text-sm">Liên hệ hỗ trợ</div>
           <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
-            <li><a href="mailto:tannguyenthanh498@gmail.com" className="hover:text-foreground">tannguyenthanh498@gmail.com</a></li>
-            <li><a href="mailto:eduplay.line@hotmail.com" className="hover:text-foreground">eduplay.line@hotmail.com</a></li>
-            <li><a href="mailto:eduplay.pro@hotmail.com" className="hover:text-foreground">eduplay.pro@hotmail.com</a></li>
+            <li><a href="mailto:Support@eduplay-studio.io.vn" className="hover:text-foreground">Support@eduplay-studio.io.vn</a></li>
           </ul>
         </div>
 
@@ -618,13 +615,6 @@ function GithubIcon({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" className={className}>
       <path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.3 0 0 1-.3 3.3 1.2 1-.3 2-.4 3-.4s2 .1 3 .4c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 3 .1 3.3.8.8 1.2 1.9 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/>
-    </svg>
-  );
-}
-function CodeIcon({ className }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className={className}>
-      <path d="m8 18-6-6 6-6" /><path d="m16 6 6 6-6 6" />
     </svg>
   );
 }

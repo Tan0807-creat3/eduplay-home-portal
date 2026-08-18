@@ -45,6 +45,7 @@ function Home() {
       <PlayModes />
       <Edubot />
       <SystemReq />
+      <SecurityNote />
       <DownloadCTA />
       <Footer />
     </div>

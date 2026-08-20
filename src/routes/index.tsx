@@ -124,10 +124,10 @@ function Hero() {
             <span className="h-2 w-2 rounded-full bg-brand-green animate-pulse" />
             Đang phát hành • v1.0.0
           </div>
-          <h1 className="mt-6 text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.02]">
-            <span className="text-gradient-brand">Learn.</span><br />
-            <span className="text-gradient-brand">Create.</span><br />
-            <span className="text-gradient-brand">Play.</span>
+          <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05]">
+            <span className="text-gradient-brand">Ứng dụng tạo trò chơi</span><br />
+            <span className="text-gradient-brand">giáo dục tương tác</span><br />
+            <span className="text-3xl sm:text-4xl lg:text-5xl text-muted-foreground">chèn ngay vào PowerPoint</span>
           </h1>
           <p className="mt-6 text-lg text-muted-foreground max-w-xl">
             Studio desktop tất cả trong một để tạo trò chơi giáo dục tương tác — chạy ngay trên

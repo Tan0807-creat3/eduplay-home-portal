@@ -77,14 +77,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "EduPlay Studio — Learn. Create. Play." },
+      { title: "EduPlay Studio — Ứng dụng tạo trò chơi giáo dục" },
       {
         name: "description",
         content:
-          "Studio desktop tất cả trong một để tạo trò chơi giáo dục tương tác, tích hợp AI Edubot.",
+          "Tải EduPlay Studio — ứng dụng tạo trò chơi giáo dục tương tác, tích hợp AI Edubot.",
       },
       { name: "author", content: "EduPlay Studio" },
       { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "EduPlay Studio" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
@@ -106,7 +107,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="vi">
       <head>
         <HeadContent />
       </head>

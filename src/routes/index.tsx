@@ -601,8 +601,8 @@ function Footer() {
           </p>
           <div className="mt-4 flex flex-wrap gap-2 text-xs">
             <a href="https://polyformproject.org/licenses/noncommercial/1.0.0" target="_blank" rel="noreferrer" className="rounded-full border border-border px-3 py-1 hover:bg-secondary">PolyForm NC 1.0</a>
-            <a href="https://eduplay-game.web.app/privacy" target="_blank" rel="noreferrer" className="rounded-full border border-border px-3 py-1 hover:bg-secondary">Chính sách bảo mật</a>
-            <a href="https://eduplay-game.web.app/terms" target="_blank" rel="noreferrer" className="rounded-full border border-border px-3 py-1 hover:bg-secondary">Điều khoản dịch vụ</a>
+            <a href="https://game.eduplay-studio.io.vn/privacy" target="_blank" rel="noreferrer" className="rounded-full border border-border px-3 py-1 hover:bg-secondary">Chính sách bảo mật</a>
+            <a href="https://game.eduplay-studio.io.vn/terms" target="_blank" rel="noreferrer" className="rounded-full border border-border px-3 py-1 hover:bg-secondary">Điều khoản dịch vụ</a>
           </div>
         </div>
 

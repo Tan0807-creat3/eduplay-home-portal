@@ -14,19 +14,50 @@ const WIKI_URL = "https://github.com/Tan0807-creat3/EduPlay-Studio/wiki";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "EduPlay Studio — Learn. Create. Play." },
+      { title: "EduPlay Studio — Ứng dụng tạo trò chơi giáo dục chèn vào PPT" },
       {
         name: "description",
         content:
-          "Studio desktop tất cả trong một để tạo trò chơi giáo dục tương tác. Tích hợp AI Edubot, 3 thể loại game, 5 dạng bài tập, xuất web hoặc HTML nhúng PowerPoint.",
+          "Tải EduPlay Studio — ứng dụng tạo trò chơi giáo dục tương tác trên desktop. Tích hợp AI Edubot, 3 thể loại game, 5 dạng bài tập, xuất web hoặc nhúng vào PowerPoint. Tạo trò chơi chèn vào PPT dễ dàng.",
       },
-      { property: "og:title", content: "EduPlay Studio — Learn. Create. Play." },
+      {
+        name: "keywords",
+        content:
+          "ứng dụng tạo trò chơi, tạo trò chơi chèn vào ppt, phần mềm tạo trò chơi giáo dục, game giáo dục, tạo quiz, trò chơi ôn tập, EduPlay Studio, AI tạo câu hỏi, nhúng PowerPoint",
+      },
+      { property: "og:title", content: "EduPlay Studio — Ứng dụng tạo trò chơi giáo dục chèn vào PPT" },
       {
         property: "og:description",
-        content: "Tạo trò chơi giáo dục tương tác ngay trên máy tính, có AI Edubot hỗ trợ.",
+        content: "Tải EduPlay Studio — ứng dụng tạo trò chơi giáo dục tương tác trên desktop, có AI Edubot hỗ trợ, xuất web hoặc nhúng PowerPoint.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://eduplay-home.lovable.app/" },
+      { property: "og:site_name", content: "EduPlay Studio" },
       { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [{ rel: "canonical", href: "https://eduplay-home.lovable.app/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          name: "EduPlay Studio",
+          applicationCategory: "EducationalApplication",
+          operatingSystem: "Windows 10/11",
+          softwareVersion: "1.0.0",
+          offers: {
+            "@type": "Offer",
+            price: "0",
+            priceCurrency: "VND",
+          },
+          description:
+            "Ứng dụng tạo trò chơi giáo dục tương tác trên desktop, tích hợp AI Edubot, hỗ trợ xuất web và nhúng vào PowerPoint.",
+          url: "https://eduplay-home.lovable.app/",
+          downloadUrl:
+            "https://github.com/Tan0807-creat3/EduPlay-Studio/releases/download/v1.0.0/EduPlay-Studio-v1.0.0-Setup.exe",
+        }),
+      },
     ],
   }),
   component: Home,
@@ -93,10 +124,10 @@ function Hero() {
             <span className="h-2 w-2 rounded-full bg-brand-green animate-pulse" />
             Đang phát hành • v1.0.0
           </div>
-          <h1 className="mt-6 text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.02]">
-            <span className="text-gradient-brand">Learn.</span><br />
-            <span className="text-gradient-brand">Create.</span><br />
-            <span className="text-gradient-brand">Play.</span>
+          <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05]">
+            <span className="text-gradient-brand">Ứng dụng tạo trò chơi</span><br />
+            <span className="text-gradient-brand">giáo dục tương tác</span><br />
+            <span className="text-3xl sm:text-4xl lg:text-5xl text-muted-foreground">chèn ngay vào PowerPoint</span>
           </h1>
           <p className="mt-6 text-lg text-muted-foreground max-w-xl">
             Studio desktop tất cả trong một để tạo trò chơi giáo dục tương tác — chạy ngay trên

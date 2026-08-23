@@ -69,6 +69,7 @@ function Home() {
       <Nav />
       <Hero />
       <Trusted />
+      <Showcase />
       <Features />
       <GameTypes />
       <QuestionTypes />

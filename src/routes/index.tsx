@@ -69,6 +69,7 @@ function Home() {
       <Nav />
       <Hero />
       <Trusted />
+      <Showcase />
       <Features />
       <GameTypes />
       <QuestionTypes />
@@ -167,9 +168,9 @@ function Hero() {
             </div>
             <div className="p-8">
                 <div className="text-center">
-                  <div className="inline-flex items-center gap-2 mb-2">
-                    <img src={logo.url} alt="" className="h-8 w-8" />
-                    <span className="font-display font-bold text-lg">EduPlay Studio</span>
+                  <div className="inline-flex items-center gap-3 mb-3">
+                    <img src={logo.url} alt="" className="h-14 w-14" />
+                    <span className="font-display font-bold text-2xl">EduPlay Studio</span>
                   </div>
                   <p className="text-xs text-muted-foreground mt-1">Learn. Create. Play.</p>
                 </div>
@@ -229,6 +230,55 @@ function Trusted() {
             <div className="text-sm text-muted-foreground mt-1">{s.v}</div>
           </div>
         ))}
+      </div>
+    </section>
+  );
+}
+
+function Showcase() {
+  const row1 = [
+    { src: "/showcase/create-project.png", alt: "Màn hình tạo dự án EduPlay Studio" },
+    { src: "/showcase/editor.png", alt: "Giao diện chỉnh sửa câu hỏi" },
+    { src: "/showcase/edubot.png", alt: "AI Edubot hỗ trợ tạo nội dung" },
+    { src: "/showcase/ppt-addin.png", alt: "Nhúng trò chơi vào PowerPoint" },
+  ];
+  const row2 = [
+    { src: "/showcase/hero-promo.png", alt: "EduPlay Studio trên laptop" },
+    { src: "/showcase/editor.png", alt: "Giao diện chỉnh sửa chi tiết" },
+    { src: "/showcase/create-project.png", alt: "Tạo dự án mới" },
+    { src: "/showcase/ppt-addin.png", alt: "Add-in PowerPoint EduPlay" },
+  ];
+  return (
+    <section className="relative overflow-hidden py-20">
+      <div className="mx-auto max-w-7xl px-6 text-center mb-12">
+        <span className="inline-block rounded-full border border-border bg-card/70 px-3 py-1 text-xs font-medium text-muted-foreground">Giao diện ứng dụng</span>
+        <h2 className="mt-4 text-3xl sm:text-4xl font-bold">Tính năng nổi bật <span className="text-gradient-brand">qua hình ảnh</span></h2>
+        <p className="mt-3 text-muted-foreground max-w-2xl mx-auto">Lướt qua các màn hình chính của EduPlay Studio — từ tạo dự án, chỉnh sửa câu hỏi, AI Edubot đến nhúng vào PowerPoint.</p>
+      </div>
+
+      <div className="relative">
+        <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-24 z-10 bg-gradient-to-r from-background to-transparent" />
+        <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-24 z-10 bg-gradient-to-l from-background to-transparent" />
+
+        <div className="flex w-max animate-marquee-left hover:[animation-play-state:paused]">
+          {[...row1, ...row1].map((img, i) => (
+            <div key={`r1-${i}`} className="w-[320px] sm:w-[420px] md:w-[520px] flex-shrink-0 px-3">
+              <div className="rounded-2xl border border-border bg-card overflow-hidden shadow-card-soft hover:shadow-float transition duration-500">
+                <img src={img.src} alt={img.alt} className="w-full h-auto object-cover" loading="lazy" />
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-5 flex w-max animate-marquee-right hover:[animation-play-state:paused]">
+          {[...row2, ...row2].map((img, i) => (
+            <div key={`r2-${i}`} className="w-[320px] sm:w-[420px] md:w-[520px] flex-shrink-0 px-3">
+              <div className="rounded-2xl border border-border bg-card overflow-hidden shadow-card-soft hover:shadow-float transition duration-500">
+                <img src={img.src} alt={img.alt} className="w-full h-auto object-cover" loading="lazy" />
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

@@ -166,14 +166,13 @@ function Hero() {
               <span className="ml-3 text-xs text-muted-foreground">EduPlay Studio</span>
             </div>
             <div className="p-8">
-              <div className="text-center">
-                <div className="inline-flex items-center gap-2 mb-2">
-                  <img src={logo.url} alt="" className="h-8 w-8" />
-                  <span className="font-display font-bold text-lg">EduPlay Studio</span>
+                <div className="text-center">
+                  <div className="inline-flex items-center gap-2 mb-2">
+                    <img src={logo.url} alt="" className="h-8 w-8" />
+                    <span className="font-display font-bold text-lg">EduPlay Studio</span>
+                  </div>
+                  <p className="text-xs text-muted-foreground mt-1">Learn. Create. Play.</p>
                 </div>
-                <p className="text-3xl font-display font-bold text-gradient-brand">EDUPLAY STUDIO</p>
-                <p className="text-xs text-muted-foreground mt-1">Learn. Create. Play.</p>
-              </div>
               <div className="mt-8 grid grid-cols-3 gap-3">
                 <MockTile color="purple" label="CREATE" cta="Bắt đầu" icon="+" />
                 <MockTile color="green" label="EDIT" cta="Mở dự án" icon="✎" />

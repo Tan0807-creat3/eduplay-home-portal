@@ -168,9 +168,9 @@ function Hero() {
             </div>
             <div className="p-8">
                 <div className="text-center">
-                  <div className="inline-flex items-center gap-2 mb-2">
-                    <img src={logo.url} alt="" className="h-8 w-8" />
-                    <span className="font-display font-bold text-lg">EduPlay Studio</span>
+                  <div className="inline-flex items-center gap-3 mb-3">
+                    <img src={logo.url} alt="" className="h-14 w-14" />
+                    <span className="font-display font-bold text-2xl">EduPlay Studio</span>
                   </div>
                   <p className="text-xs text-muted-foreground mt-1">Learn. Create. Play.</p>
                 </div>

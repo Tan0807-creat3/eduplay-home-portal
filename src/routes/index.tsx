@@ -236,19 +236,6 @@ function Trusted() {
 }
 
 function Showcase() {
-  const row1 = [
-    { src: "/showcase/home.png", alt: "Trang chủ EduPlay Studio: Tạo mới, Chỉnh sửa, Chơi" },
-    { src: "/showcase/editor.png", alt: "Trình chỉnh sửa câu hỏi và xuất bản của EduPlay Studio" },
-    { src: "/showcase/ppt-addin.png", alt: "Add-in EduPlay chèn trò chơi vào PowerPoint" },
-    { src: "/showcase/game-quiz.png", alt: "Trò chơi trắc nghiệm đúng/sai đã xuất bản" },
-  ];
-  const row2 = [
-    { src: "/showcase/game-millionaire.png", alt: "Trò chơi Ai là triệu phú do EduPlay Studio tạo" },
-    { src: "/showcase/game-fish.png", alt: "Trò chơi Bắt cá do EduPlay Studio tạo" },
-    { src: "/showcase/game-start.png", alt: "Màn hình bắt đầu trò chơi" },
-    { src: "/showcase/home.png", alt: "Giao diện chính EduPlay Studio" },
-  ];
-
   return (
     <section className="relative overflow-hidden py-20">
       <div className="mx-auto max-w-7xl px-6 text-center mb-12">
@@ -257,28 +244,14 @@ function Showcase() {
         <p className="mt-3 text-muted-foreground max-w-2xl mx-auto">Lướt qua các màn hình chính của EduPlay Studio — từ tạo dự án, chỉnh sửa câu hỏi, AI Edubot đến nhúng vào PowerPoint.</p>
       </div>
 
-      <div className="relative">
-        <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-24 z-10 bg-gradient-to-r from-background to-transparent" />
-        <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-24 z-10 bg-gradient-to-l from-background to-transparent" />
-
-        <div className="flex w-max animate-marquee-left hover:[animation-play-state:paused]">
-          {[...row1, ...row1].map((img, i) => (
-            <div key={`r1-${i}`} className="w-[320px] sm:w-[420px] md:w-[520px] flex-shrink-0 px-3">
-              <div className="rounded-2xl border border-border bg-card overflow-hidden shadow-card-soft hover:shadow-float transition duration-500">
-                <img src={img.src} alt={img.alt} className="w-full h-auto object-cover" loading="lazy" />
-              </div>
-            </div>
-          ))}
-        </div>
-
-        <div className="mt-5 flex w-max animate-marquee-right hover:[animation-play-state:paused]">
-          {[...row2, ...row2].map((img, i) => (
-            <div key={`r2-${i}`} className="w-[320px] sm:w-[420px] md:w-[520px] flex-shrink-0 px-3">
-              <div className="rounded-2xl border border-border bg-card overflow-hidden shadow-card-soft hover:shadow-float transition duration-500">
-                <img src={img.src} alt={img.alt} className="w-full h-auto object-cover" loading="lazy" />
-              </div>
-            </div>
-          ))}
+      <div className="mx-auto max-w-7xl px-6">
+        <div className="relative rounded-3xl border border-border bg-card overflow-hidden shadow-float">
+          <iframe
+            src="https://eduplaypage.ai.studio/"
+            title="Bộ sưu tập hình ảnh EduPlay Studio"
+            loading="lazy"
+            className="block w-full h-[560px] sm:h-[640px] md:h-[720px] border-0"
+          />
         </div>
       </div>
     </section>

@@ -237,17 +237,18 @@ function Trusted() {
 
 function Showcase() {
   const row1 = [
-    { src: "/showcase/create-project.png", alt: "Màn hình tạo dự án EduPlay Studio" },
-    { src: "/showcase/editor.png", alt: "Giao diện chỉnh sửa câu hỏi" },
-    { src: "/showcase/edubot.png", alt: "AI Edubot hỗ trợ tạo nội dung" },
-    { src: "/showcase/ppt-addin.png", alt: "Nhúng trò chơi vào PowerPoint" },
+    { src: "/showcase/home.png", alt: "Trang chủ EduPlay Studio: Tạo mới, Chỉnh sửa, Chơi" },
+    { src: "/showcase/editor.png", alt: "Trình chỉnh sửa câu hỏi và xuất bản của EduPlay Studio" },
+    { src: "/showcase/ppt-addin.png", alt: "Add-in EduPlay chèn trò chơi vào PowerPoint" },
+    { src: "/showcase/game-quiz.png", alt: "Trò chơi trắc nghiệm đúng/sai đã xuất bản" },
   ];
   const row2 = [
-    { src: "/showcase/hero-promo.png", alt: "EduPlay Studio trên laptop" },
-    { src: "/showcase/editor.png", alt: "Giao diện chỉnh sửa chi tiết" },
-    { src: "/showcase/create-project.png", alt: "Tạo dự án mới" },
-    { src: "/showcase/ppt-addin.png", alt: "Add-in PowerPoint EduPlay" },
+    { src: "/showcase/game-millionaire.png", alt: "Trò chơi Ai là triệu phú do EduPlay Studio tạo" },
+    { src: "/showcase/game-fish.png", alt: "Trò chơi Bắt cá do EduPlay Studio tạo" },
+    { src: "/showcase/game-start.png", alt: "Màn hình bắt đầu trò chơi" },
+    { src: "/showcase/home.png", alt: "Giao diện chính EduPlay Studio" },
   ];
+
   return (
     <section className="relative overflow-hidden py-20">
       <div className="mx-auto max-w-7xl px-6 text-center mb-12">

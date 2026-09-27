@@ -249,7 +249,7 @@ function Showcase() {
           <iframe
             src="https://eduplaypage.ai.studio/"
             title="Bộ sưu tập hình ảnh EduPlay Studio"
-            loading="lazy"
+            loading="eager"
             className="block w-full h-[560px] sm:h-[640px] md:h-[720px] border-0"
           />
         </div>

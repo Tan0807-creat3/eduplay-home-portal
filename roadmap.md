@@ -1,0 +1,5 @@
+- [ ] Add the math/chemistry equation-composition feature to the home page.
+- [ ] Build the 25-question, seven-section survey at /khaosat with validated persistent submissions.
+- [ ] Build a public /danhgia results page with overall and section-level aggregate summaries.
+- [ ] Add both public pages to navigation, sitemap, and route-specific metadata.
+- [ ] Verify submission and results views, review build logs, and commit all request changes.
